@@ -1,0 +1,46 @@
+﻿<!DOCTYPE html>
+
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="utf-8" />
+    <title></title>
+
+</head>
+<body>
+    <form class="calc" name="f1">
+
+        <label>Число 1:</label><br />
+        <input type="text" id="num1" name="number1"><br />
+
+        <label>Число 2:</label><br />
+        <input type="text" id="num2" name="number2"><br />
+
+        <label>Резултат:</label><br />
+        <input type="text" id="result" name="res" readonly><br />
+
+        <div class="operations">
+            <label><input type="radio" name="op" value="add" checked> Събиране</label><br>
+            <label><input type="radio" name="op" value="sub"> Изваждане</label><br>
+            <label><input type="radio" name="op" value="mul"> Умножение</label><br>
+            <label><input type="radio" name="op" value="div"> Деление</label>
+        </div>
+
+        <div class="btns">
+            <button onclick="calculate()">ИЗЧИСЛИ</button>
+            <input type="reset" value="Ново въвеждане" />
+        </div>
+
+    </form>
+    <script type="text/javascript">
+        function calculate() {
+            var n1 = Number(f1.number1.value);
+            var n2 = Number(document.getElementById("num2").value);
+            var resOK = document.getElementById("result");
+            
+            resOK.value = (n1 + n2).toString();
+
+        }
+    </script>
+
+</body>
+</html>

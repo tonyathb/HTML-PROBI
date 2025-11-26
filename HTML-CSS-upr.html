@@ -1,0 +1,96 @@
+﻿<!DOCTYPE html>
+
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="utf-8" />
+    <title>STYLES in CSS</title>
+
+   <style type="text/css">
+      h2{
+           color:red;
+          font-size:1.5em;
+          border: 3px solid blue;
+         /* border-top-style:dotted;
+          border-right-style:dashed;
+          border-bottom-style:  groove;
+          border-left-style:inset;*/
+            border-radius:7px 4px;
+              
+      }
+      #two {
+          color:magenta;
+          /*text-indent:25px;*/
+      }
+      .one{
+          color:gray;
+      }
+       p + p {
+           color: black;
+       }
+       div+p{
+           color:mediumpurple;
+       }
+      .one h2+p{
+          color:pink;
+      }
+     
+      #two h2+p{
+           color:orange;
+       }
+
+       .one div p:first-child, #two div p:first-child {
+           color: blue;
+           font: italic bold 14px arial,verdana blue;
+       }
+       /**/
+      .one div p{
+          color:yellow;
+      }
+      #two div p{
+          color:lawngreen;
+      }
+      
+
+
+   </style>
+</head>
+<body>
+    Основният цвят в страницата е ЧЕРЕН
+    <h1> Аз съм заглавие с 2em</h1>
+    <div class="one">
+        <h2>Направи ме с ЧЕРВЕНИ БУКВИ i 1.5em</h2>
+
+        <p>Paragraph 1. Naprawi me PINK.</p>
+
+        <p>Paragraph 2.</p>
+        Тези параграфи са вложени => 25px навътре
+        <div>
+            <p>Paragraph 2A.  BLUE</p>
+            <p>Paragraph 2B.  Yellow</p>
+            <p>Paragraph 2C.  Yellow</p>
+        </div>
+
+        <p>Paragraph 3. PURPLE</p>
+        Some code. Some code. Some code. ///// GRAY
+        <p>Paragraph 4.</p>
+    </div>
+   
+    <div id="two">
+        <h2>Направи ме с ЧЕРВЕНИ БУКВИ</h2>
+
+        <p>Paragraph 1.Napravi me ORANGE</p>
+
+        <p>Paragraph 2.</p>
+        Тези параграфи са вложени => 25px навътре
+        <div>
+            <p>Paragraph 2A. da e BLUE</p>
+            <p>Paragraph 2B. da e green</p>
+            <p>Paragraph 2C. da e green</p>
+        </div>
+
+        <p>Paragraph 3.  PURPLE</p>
+        Some code. Some code. Some code.   ////MAGENTA
+        <p>Paragraph 4.</p>
+    </div>
+</body>
+</html>

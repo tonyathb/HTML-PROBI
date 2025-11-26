@@ -1,0 +1,53 @@
+﻿<!DOCTYPE html>
+
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="utf-8" />
+    <title>MyReg</title>
+</head>
+<body>
+    <form method="post" action="https://chat.openai.com/">
+        <label for="fN">Име:</label><br />
+        <input type="text" name="txtName" id="fN" /> <br />
+
+        <label for="lastN">Фамилия:</label>   <br />
+        <input type="text" id="lastN" name="txtLastName" />
+        <br />
+        <label for="pas"> Password: </label>
+        <input type="password" id="pas" name="txtPassword" />
+        <br />
+
+
+
+        <input type="checkbox" name="ch" value="true" id="checkboxes1" />
+        <label for="checkboxes1">Народни танци</label>
+        <br />
+        <input type="checkbox" name="ch" value="четене" id="checkboxes2" />
+        <label for="checkboxes2">Четене на книги</label>
+        <br />
+        <input type="checkbox" name="ch" value="кино" id="checkboxes3" />
+        <label for="checkboxes3">Кино</label>
+
+        <br />
+        <br />
+        <input type="radio" name="socium" value="student" id="rb1" />
+        <label for="rb1">Student</label>
+        <br />
+        <br />
+
+        <input type="radio" name="socium" value="worker" id="rb2" />
+        <label for="rb2">Worker</label>
+        <br />
+        <br />
+        <input type="radio" name="socium" value="pensioner" id="rb3" />
+        <label for="rb3">Pensioner</label>
+
+        <br />
+        <br />
+        <input type="submit" value="SEND" />
+        <input type="reset" name="btnReset" value="Clear Me !" />
+
+
+    </form>
+</body>
+</html>

@@ -1,0 +1,129 @@
+﻿<!DOCTYPE html>
+
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="utf-8" />
+    <title></title>
+    <style>
+        form {
+            /*width: 60%;*/
+            min-height: 95vh;
+            display:flex;
+            flex-direction:row;
+        }
+        #genre1, #genre2{
+            width:30%;
+            background-color:lightcyan;
+        }
+        /*div {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 95vh;
+            font-family: cursive;
+            width: 100%;
+        }*/
+
+        input {
+            border-radius: 10px;
+            font-family: cursive;
+        }
+
+        button {
+            border-radius: 10px;
+            font-size: 25px;
+            width: 50%;
+        }
+
+        label {
+            font-size: 18px;
+        }
+
+        select {
+            border-radius: 5px;
+            border: 2px solid black;
+            font-size: 18px;
+        }
+
+        fieldset {
+            border-radius: 10px;
+        }
+
+        legend {
+            font-size: 25px;
+        }
+       
+    </style>
+</head>
+<body>
+
+    <div>
+        <form name="main-form" action="https://chat.openai.com/" method="get">
+            <fieldset>
+                <legend>Форма за регтистрация на книги</legend>
+                <label for="heading">Заглваие</label>
+                <input id="heading" type="text" name="heading" value="" placeholder="Име на заглавие.." />
+
+                <label for="author">Автор</label>
+                <input id="author" type="text" name="author" value="" placeholder="Име на автор..." />
+
+
+                <fieldset id="genre1">
+                    <legend>Допълнителни опции</legend>
+                    <input id="checkbox1-1" type="checkbox" name="options" value="Твърда корица"/>
+                    <label for="checkbox1-1">Твърда корица</label><br />
+
+                    <input id="checkbox1-2" type="checkbox" name="options" value="Онлайн" />
+                    <label for="checkbox1-2">Онлайн - вариант</label><br />
+
+                    <input id="checkbox1-3" type="checkbox" name="options" value="Поредица" />
+                    <label for="checkbox1-3">Поредица</label><br />
+                    <br />
+                </fieldset>
+
+                <fieldset id="genre2">
+                    <legend>Жанр</legend>
+                    <input id="checkbox1" type="radio" name="janr" value="поезия" checked />
+                    <label for="checkbox1">Поезия</label><br />
+
+                    <input id="checkbox2" type="radio" name="janr" value="роман" />
+                    <label for="checkbox2">Роман</label><br />
+
+                    <input id="checkbox3" type="radio" name="janr" value="публицистичен" />
+                    <label for="checkbox3">Публицистичен</label><br />
+
+
+                    <input id="checkbox4" type="radio" name="radio" value="енциклопедия" />
+                    <label for="checkbox4">Енциклопедия</label><br />
+                    <br />
+                </fieldset>
+
+                <label for="dropbox">Издателство</label><br />
+                <select id="dropbox" name="gender">
+                    <option value="Просвета" selected="selected">Просвета</option>
+                    <option value="Булвест 2000">Булвест 2000</option>
+                    <option value="Анубис">Анубис</option>
+                </select>
+                <br />
+                <label class="theme" >Тематика</label><br />
+                <select name="content" multiple="multiple" class="theme">
+                    <option value="option1" selected="selected">Романтика</option>
+                    <option value="option2">Ужаси</option>
+                    <option value="option3">Криминале</option>
+                    <option value="option4">Драма</option>
+                </select>
+
+                <br />
+                <br />
+
+
+                <input type="submit" value="ИЗПРАТИ" />
+                <input type="reset" value="Изчисти" />
+                <br />
+                <br />
+
+            </fieldset>
+        </form>
+    </div>
+</body>
+</html>

@@ -1,0 +1,158 @@
+﻿<!DOCTYPE html>
+
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="utf-8" />
+    <title></title>
+    <style>
+        fieldset {
+            width: 420px;
+            background-color: lightpink;
+        }
+
+        legend {
+            text-align: center;
+        }
+
+        label {
+            font-size: 14px;
+            font-family: Candara;
+        }
+
+        form {
+        }
+    </style>
+</head>
+<body>
+    <form>
+        <fieldset>
+            <legend>Register</legend>
+            <label for="ime">Име:</label>
+            <input type="text" name="name" placeholder="Въведи име" value="" />
+            <br />
+            <br />
+            <label for="familiq">Фамилия:</label>
+            <input type="text" name="surname" placeholder="Въведи фамилия" value="" />
+            <br />
+            <br />
+            <label for="egene">EГН:</label>
+            <input type="text" name="egn" placeholder="Въведи егн" title="ЕГН-то трябва да съдържа 10 цифри!" pattern="[1-9]{0}[0-9]{10}">
+
+            <br />
+            <br />
+            <fieldset>
+                <legend>Заетост:</legend>
+                <label for="rb1">Работещ</label>
+                <input type="radio" name="occupation" value="worker" id="rb1" />
+                <br />
+                <label for="rb2">Пенсионер</label>
+                <input type="radio" name="occupation" value="retired" id="rb2" />
+                <br />
+                <label for="rb3">Учащ</label>
+                <input type="radio" name="occupation" value="student" id="rb3" />
+                <br />
+            </fieldset>
+
+            <fieldset>
+                <legend>Избери пол:</legend>
+                <label for="ch1">Мъж</label>
+                <input type="checkbox" name="gender" checked="checked" onclick="isValidNikol()" />
+            </fieldset>
+            <br />
+            <input type="submit"  value="Изпрати" />
+            <br />
+            <input type="reset"  value="Изчисти" />
+
+        </fieldset>
+    </form>
+    <br />
+    <br />
+    <style>
+        div {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 95vh;
+            width: 100%;
+        }
+
+        #name, #fname, #EGN {
+            width: 50%;
+            float: right;
+        }
+
+        fieldset fieldset {
+            border-radius: 5px;
+        }
+    </style>
+    <div>
+        <!-- G. Mitev -->
+        <form name="fMitev">
+            <fieldset>
+                <legend>Регистрация</legend>
+                <label for="name">Име</label>
+                <input id="nameFirst" type="text" name="nameFirst"  />
+                <br />
+                <br />
+                <label for="fname">Фамилия</label>
+                <input id="fname" type="text" name="fname"  />
+                <br />
+                <br />
+                <label for="EGN">ЕГН</label>
+                <input id="EGN" type="text" name="egn"  />
+                <br />
+                <br />
+                <fieldset>
+                    <legend>Заетост</legend>
+                    <input id="radio1" type="radio" name="occupation" value="worker" selected />
+                    <label for="radio1">Работещ</label>
+                    <br />
+                    <input id="radio2" type="radio" name="occupation" value="pensioner" />
+                    <label for="radio2">Пенсионер</label>
+                    <br />
+                    <input id="radio3" type="radio" name="occupation" value="student" />
+                    <label for="radio3">Учащ</label>
+                    <br />
+                </fieldset>
+                <fieldset>
+                    <legend>Пол</legend>
+                    <input id="male" type="checkbox" name="gender" />
+                    <label for="male">Мъж</label>
+                    <br />
+                </fieldset>
+                <input type="button" value="Submit the data" onclick="isValid();" />
+                <input type="reset" name="reset" />
+            </fieldset>
+
+        </form>
+    </div>
+
+    <script>
+        function isValid() {
+            var nameValue = document.getElementById("nameFirst").value;
+            var fnameValue = document.getElementById("fname").value;
+            var egnValue = document.getElementById("EGN").value;
+            var ocupationValue = document.fMitev.occupation.value;
+            var genderControl = document.fMitev.gender;
+
+            var genderValue = "";                        
+            if (genderControl.checked) {
+                genderValue = "m";
+            } else {
+                genderValue = "f";
+            }
+            
+
+
+            alert("Ти си " + nameValue + " " +
+                fnameValue + "\n" +
+                egnValue + " " + "\n" +
+                genderValue + " " +
+                ocupationValue + " ");
+
+
+        }
+    </script>
+
+</body>
+</html>

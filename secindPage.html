@@ -1,0 +1,119 @@
+﻿<!DOCTYPE html>
+
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="utf-8" />
+    <title>STYLES in CSS</title>
+    <link rel="icon" href="burger_fast_food_icon_256943.png" type="image/x-icon" />
+    <style type="text/css">
+       
+        div.one{
+            color:gray;
+
+        }
+        div#two{
+            color:magenta;
+        }
+        p {
+            color: black;
+        }
+        h1 {
+            font-size: 2em;
+        }
+
+        h2 {
+            color: red;
+        }
+
+        div.one h2 {
+            font-size: 2em;
+        }
+
+            div.one h2 + p {
+                color: pink;
+            }
+
+        div#two h2 + p {
+            color: orange;
+        }
+
+        div div p {
+            color: blue;
+            text-indent:25px;
+        }
+
+
+
+        div.one div p + p {
+            color: yellow;
+        }
+
+        div#two div p + p {
+            color: green;
+        }
+
+        div + p {
+            color: mediumpurple;
+        }
+         
+        a:link{
+             color:green;
+             text-decoration:none;
+         }
+        a:visited {
+            background-color:cornflowerblue;
+        }
+        a:hover {
+            background-color:lightyellow;
+            text-decoration-color:red;
+        }
+
+    </style>
+</head>
+<body>
+    <a  href="https://css.w3schools.pro/%d0%b2%d1%80%d1%8a%d0%b7%d0%ba%d0%b8/">
+    Да изучим хиперлинковете в HTML
+    </a>
+
+      <br />
+      <br />
+      <br />
+    Основният цвят в страницата е ЧЕРЕН
+    <h1> Аз съм заглавие с 2em</h1>
+    <div class="one">
+        <h2>Направи ме с ЧЕРВЕНИ БУКВИ i 1.5em</h2>
+
+        <p>Paragraph 1. Naprawi me PINK.</p>
+
+        <p>Paragraph 2.</p>
+        Тези параграфи са вложени => 25px навътре
+        <div>
+            <p>Paragraph 2A.  BLUE</p>
+            <p>Paragraph 2B.  Yellow</p>
+            <p>Paragraph 2C.  Yellow</p>
+        </div>
+
+        <p>Paragraph 3. PURPLE</p>
+        Some code. Some code. Some code. ///// GRAY
+        <p>Paragraph 4.</p>
+    </div>
+
+    <div id="two">
+        <h2>Направи ме с ЧЕРВЕНИ БУКВИ</h2>
+
+        <p>Paragraph 1.Napravi me ORANGE</p>
+
+        <p>Paragraph 2.</p>
+        Тези параграфи са вложени => 25px навътре
+        <div>
+            <p>Paragraph 2A. da e BLUE</p>
+            <p>Paragraph 2B. da e green</p>
+            <p>Paragraph 2C. da e green</p>
+        </div>
+
+        <p>Paragraph 3.  PURPLE</p>
+        Some code. Some code. Some code.   ////MAGENTA
+        <p>Paragraph 4.</p>
+    </div>
+</body>
+</html>

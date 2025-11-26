@@ -1,0 +1,31 @@
+﻿#div-1 {
+    position: relative;
+    width:70%;
+    padding: 20px;
+    background-color: lemonchiffon;
+    /*width: 420px;*/
+}
+
+#div1a {
+    position: absolute;
+    background-color: lawngreen;
+    top: 10px;
+    /*left: 100px;*/
+    right:0;
+    /*width:200px;*/
+    width:45%;
+}
+
+#div1b {
+    position: absolute;
+    background-color: sandybrown;
+    top: 10px;
+    left: 10px;
+    /*width: 200px;*/
+    width: 45%;
+}
+
+#div1c {
+    position: static;
+    background-color: lightskyblue;
+}

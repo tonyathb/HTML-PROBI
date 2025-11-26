@@ -1,0 +1,85 @@
+﻿<!DOCTYPE html>
+
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<style>
+
+    div {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        min-height: 95vh;
+    }
+
+    input {
+        border-radius: 10px 0px 10px 0px;
+    }
+
+    button {
+        border-radius: 10px 0;
+        10px 0px;
+    }
+
+    select {
+        border-radius: 5px;
+        border: 2px solid black;
+    }
+</style>
+</head>
+<body>
+
+    <div>
+        <form action="https://chat.openai.com/; method="get">
+            <label for="fn">First Name</label><br />
+            <input id="fn" type="text" name="firstName" value="" placeholder="First name" /><br />
+            <br />
+            <label for="ln">Last Name</label><br />
+            <input id="ln" type="text" name="lastName" value="" placeholder="Last name" /><br />
+            <br />
+            <label for="pass">Password</label><br />
+            <input id="pass" type="password" name="password" value="" placeholder="Password" /><br />
+            <br />
+
+            <input id="checkbox1" type="checkbox" name="checkbox1" value="coding" checked />
+            <label for="checkbox1">Coding</label><br />
+
+            <input id="checkbox2" type="checkbox" name="checkbox2" value="eating" />
+            <label for="checkbox2">Eating</label><br />
+
+            <input id="checkbox3" type="checkbox" name="checkbox3" value="sleeping" />
+            <label for="checkbox3">Sleeping</label><br />
+            <br />
+            <fieldset>
+                   <legend>DOPYLNITELNO</legend>
+
+                <label for="dropbox">Gender:</label><br />
+                <select id="dropbox" name="gender">
+                    <option value="Male" selected="selected">Male</option>
+                    <option value="Female">Female</option>
+                    <option value="Other">Other</option>
+                </select>
+                <br />
+                <br />
+                <label for="dropbox">Gender:</label><br />
+                <select name="hobbies" multiple="multiple">
+                    <option value="Eating" selected="selected">Eating</option>
+                    <option value="Coding">Coding</option>
+                    <option value="Sleeping">Sleeping</option>
+                </select>
+                <br />
+                <br />
+
+            </fieldset>
+                <button type="submit" name="submit" value="SEND">Submit</button>
+                <button type="reset">Clear</button>
+                <br />
+                <br />
+                <br />
+                <input type="color" class="form-control form-control-color" id="exampleColorInput" value="#0" title="Choose your color">
+                <br />
+            
+        </form>
+    </div>
+</body>
+</html>

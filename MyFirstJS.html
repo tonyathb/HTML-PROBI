@@ -1,0 +1,57 @@
+﻿<!DOCTYPE html>
+
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="utf-8" />
+    <title></title>
+    <script type="text/javascript">
+        function Greating() {
+            for (var i = 1; i < 11; i++) {
+                document.getElementById("cicle").innerHTML += i + '. Hello, Mrs Belezireva!<br>';
+            }
+        }
+    </script>
+</head>
+<body>
+    <script>
+        var answer = confirm("Are you? ");
+        if (answer) {
+            alert("Natisnat e OK!")
+        } else {
+            alert(">>>> CANCEL >>>");
+        }
+
+
+
+    </script>
+    <h1 id="chasovnik">Tuk ste ima chasovnik</h1>
+    <img src="images/22-22 2022-02-22.png" 
+         onclick="Greating();" />
+     <div id="cicle"></div>
+
+    <script type="text/javascript">
+
+        var myClock = new Date();
+        var labelTime = document.getElementById("chasovnik");
+        labelTime.innerHTML =
+            myClock.getHours() + ':' +
+            myClock.getMinutes() + ':' +
+            myClock.getSeconds();
+        labelTime.style = 'color:red;';
+
+
+
+
+
+
+                //var x = 1.2;
+                //var y = 5;
+                //var result = "Rezult:";
+                //result = x + y;
+                //console.log(x + y);
+                //console.log('Rezultat= '+ result);
+
+    </script>
+
+</body>
+</html>

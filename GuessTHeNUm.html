@@ -1,0 +1,45 @@
+﻿<!DOCTYPE html>
+
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="utf-8" />
+    <title></title>
+     <script type="text/javascript">
+         function isGuessed() {
+             var message = "";
+             var target = document.getElementById("pass").value;
+             var num = guess.guessed.value;
+             if (target>=1 && target<=100) {
+                 if (num == target) {
+                     message = "You have guessed the number";
+                 }
+                 if (num > target) {
+                     message = "The number is lower";
+                 }
+                 if (num < target) {
+                     message = "The number is higher";
+                 }
+             } else {
+                 message = "Enter number from 1 to 100";
+             }
+             alert(message);
+         }
+     </script>
+</head>
+<body>
+    <form name="guess">
+        <fieldset>
+            <legend><b>Guess the number!!!</b></legend>
+            <label for="pass">Enter number: </label>
+            <input type="password" name="target" id="pass" />
+            <br />
+            <label for="guessed">Give me a number: </label>
+            <input type="text" name="guessed" id="guessed" />
+            <br />
+            <input type="reset" name="ResetBtn" id="ResetBtn" />
+            <input type="button" name="SubmitBtn" id="SubmitBtn" onclick="isGuessed();" value="Guess!"/>
+        </fieldset>
+
+    </form>
+</body>
+</html>

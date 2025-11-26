@@ -1,0 +1,99 @@
+﻿<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <title>П О З Н А Й  Ч И С Л О Т О</title>
+    <script>
+        var br = 0;
+        function poznay() {
+            if (document.f.i1.value == "") {
+                alert("ВЪВЕДИ ЧИСЛО ЗА ПОЗНАВАНЕ!");
+                document.f.i1.focus();
+            }
+            else {
+                br++;
+                if (document.f.i1.value == document.f.i2.value) {
+                    document.f.message.value = "Б Р А В О о о !";
+                    document.f.kray.value = "ПОЗНА от " + br.toString() + "-ия  ПЪТ !";
+                    br = 0;
+                }
+                else
+                    if (document.f.i1.value > document.f.i2.value) {
+                        document.f.message.value = "НАГОРЕ";
+                        //br++;
+                    }
+                    else {
+                        document.f.message.value = "НАДОЛУ";
+                        //br++;
+                    }
+            }
+        }
+    </script>
+</head>
+<body onload="reLoad();">
+    <form name="f">
+        <table width="350" border="0" bgcolor="#DDDDDD" cellpadding="7">
+            <tr>
+                <td align="right" width="100"><label for="id1">Въведи число от 1 до 100:</label></td>
+                <td align="left"><input type="password" size="2" name="hostNum" id="id1" /></td>
+            </tr>
+            <tr>
+                <td align="right" width="100">Познай числото:</td>
+                <td align="left"><input type="text" size="12" name="currentNum" /></td>
+
+                <td align="left">
+                    <div style="">
+                        <input type="text" size="12" id="msg" name="message" readonly="readonly" style="font-size:14px; color:#FF0000" />
+                    </div>
+                </td>
+
+            </tr>
+            <tr align="center">
+                <td colspan="3" align="center"><input type="text" name="kray" size="40" readonly="readonly" style="font-size:14px; color:Blue" /></td>
+            </tr>
+
+            <tr>
+                <td align="center">
+                    <input type="reset" value="НОВА ИГРА" onclick="reLoad();" />
+                </td>
+                <td colspan="2" align="center">
+                    <input type="button" value="ПРОВЕРИ" onclick="verify()" />
+                </td>
+            </tr>
+        </table>
+    </form>
+    <script>                                             
+        var counter = 0;
+        function reLoad() {
+            document.f.hostNum.focus();
+            var rndNmber = Math.floor(Math.random() * 100 + 1);
+            f.hostNum.value = rndNmber;
+        }
+        function verify() {
+            var hostNumber = f.hostNum.value;
+            var currentNumber = f.currentNum.value;
+
+            var messageBox = document.getElementById("msg");
+
+            if (hostNumber === "" || currentNumber === "") {
+                alert("Igray si igrata choweshki!!!!");
+                return;
+            }
+            if (currentNumber > hostNumber) {
+                /*f.message.value */messageBox.value = "NADOLU  !!!!";
+                counter++;
+            } else if (currentNumber < hostNumber) {
+                f.message.value = "Nagore !!!";
+                counter++;
+            } else {
+                f.message.value = "BRAVOO  !!!";
+                f.message.style = "color:red; font-weight=bold;";
+                f.kray.value = "Позна от " + counter + "път!";
+            }
+        }
+
+
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,20 @@
+﻿body
+{
+    background-color:gray;
+}
+.out{
+    background-color:salmon;
+    display:flex;
+    flex-wrap:wrap;
+}
+div div{
+    max-width:50%;
+    min-width:30%;
+    height:150px;
+    background-color:greenyellow;
+    margin:30px 20px;
+
+}
+#first{
+    background-color:lightseagreen;
+}
